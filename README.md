@@ -21,3 +21,7 @@ The application and its tests were **not** run for this summary. Treat the list 
 ## Running it
 
 See `SETUP.md`. Needs Python 3.11+, Docker, PostgreSQL, Redis, Neo4j and a model provider.
+
+## License
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE). It excludes Anthropic, PBC, so it is not an OSI-approved open source license.
